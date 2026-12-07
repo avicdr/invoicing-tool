@@ -1,0 +1,22 @@
+# Logs & build
+node_modules
+dist
+dist-e2e
+dist-ssr
+*.local
+.vercel
+
+# Environment
+.env
+.env*
+!.env.example
+
+# Testing
+playwright-report
+test-results
+coverage
+*.traineddata
+
+# OS
+.DS_Store
+Thumbs.db
